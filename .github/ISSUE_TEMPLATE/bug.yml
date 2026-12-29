@@ -1,0 +1,16 @@
+name: Phase geometry or control discrepancy
+description: Report reproducible behavior
+title: "[Bug]: "
+body:
+  - type: textarea
+    id: state
+    attributes:
+      label: Draft / applied angle, mirror and inverse values
+    validations:
+      required: true
+  - type: textarea
+    id: values
+    attributes:
+      label: Expected and actual geometry or readout, browser and viewport
+    validations:
+      required: true
