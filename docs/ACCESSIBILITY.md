@@ -1,0 +1,3 @@
+# Accessibility
+
+The angle and inverse sliders are native inputs with labelled outputs, keyboard arrows and endpoints, plus presets as native buttons. Draft state and Apply are clearly separated. Undo disabled when empty, Reset and mirror are native controls. A live status reports draft and applied history changes; textual phase, numerical applied angle, fraction and inverse branch values are independent of the graphical disk. SVG title/description explains current fraction. The orbit is explicitly schematic; no color-only instructions. Responsive layout collapses to one column. No animation, audio, time limits or motion is required. Browser scope is targeted regression testing, not a formal WCAG certification.
