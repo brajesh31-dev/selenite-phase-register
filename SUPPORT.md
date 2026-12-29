@@ -1,0 +1,3 @@
+# Support
+
+For unexpected displays, record draft/applied angle, fraction, mirror state and inverse setting. Draft intentionally leaves the disk unchanged until Apply. The same fraction can have two phase angles, and the mirrored illustration does not change numeric quantities. This instrument does not supply observing times, locations or navigation. Open a focused issue with browser/viewport and reproducible behavior.
