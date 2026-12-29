@@ -1,0 +1,9 @@
+# Geometry and domain
+
+Let θ be a relative illustrative phase angle in integer degrees, 0…360. Let t=θπ/180. The ideal projected illuminated fraction is f=(1−cos t)/2, equivalently sin²(t/2). This is not an apparent brightness model. The names use the four exact major boundaries (0/360,90,180,270) and four open intervals; no date or real ephemeris is calculated.
+
+For vertical normalized coordinate y∈[−1,1], circle half-width h=√(1−y²). For waxing θ≤180, the terminator x=cos t·h and the illuminated chord is from x to h. For waning θ>180, x=−cos t·h and the chord extends from −h to x. Thus bright chord width is (1−cos t)h on either branch, and its area divided by π equals (1−cos t)/2. A separate numeric midpoint-strip integration independently approximates that area in the model test.
+
+SVG centre (120,120), radius 90. The bright path follows one outer semicircle with sweep 1 waxing or 0 waning and returns via an elliptical terminator with horizontal radius |90 cos t|. The returning sweep is 1 when terminator is left of the centre, 0 when right. At θ=90,270 the elliptical radius is exactly zero and the terminator is a line. New uses no path; Full two half circle arcs. No mask interpolation, opacity proxy or image swapping. Browser tests use SVGGeometryElement.isPointInFill to test actual rendered geometry independent of the numeric receipt.
+
+Inverse percent p in 0…100 maps to acos(1−2p/100)×180/π and 360 minus that angle. At p=0, endpoints are the same phase; p=100 branches coincide at180. Orbit visualization maps the angle to an arbitrary circle of radius65 centered (130,80), with new toward the source symbol. It has no physical scale or real orientation. Mirror changes only the disk transform and is not tied to hemisphere or observing location.
