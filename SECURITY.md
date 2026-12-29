@@ -1,0 +1,3 @@
+# Security
+
+Static local-only teaching interface: no personal data, coordinates, credentials, remote APIs, tracking, audio or storage. Model angle/percentage validates bounded integers; dynamic textual data uses textContent and SVG attributes are generated from trusted bounded numeric values. Tests serve only known static project paths over loopback. Please report reproducible issues through repository Security where enabled, with affected commit and minimal benign example. No SLA.
