@@ -1,0 +1,5 @@
+# Provenance
+
+The educational facts come from official NASA pages, [Moon Phases](https://science.nasa.gov/moon/moon-phases/) and [Lunar Phases Interactive Lab](https://science.nasa.gov/learn/heat/resource/lunar-phases-interactive-lab/), viewed 29 December 2026. These pages discuss phase geometry and reflected sunlight. Only broadly factual ideas and standard phase names are used. The mathematical projected-disk formula, path construction, source files, art and layout are independently implemented; no NASA image, logo, diagram, source or visual composition is copied.
+
+The official indexed 2026 [Lunar Landing Site Navigator](https://www.spaceappschallenge.org/2026/challenges/lunar-landing-site-navigator/) challenge provides a broader public lunar visualization inspiration. Its operational scope includes candidate landing sites, times and lighting/communication conditions. This project intentionally does none of that: it is a simplified teaching model of whole-disk illumination, not an operational solution, contest entry or NASA-authorized tool. No participant source, datasets or art used. No audio or protected media.
